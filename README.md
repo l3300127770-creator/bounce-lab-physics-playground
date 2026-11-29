@@ -1,3 +1,21 @@
+# bounce-lab-physics-playground
+
+[![make.fun · best-physics-sandbox-game-20261129-0300](https://make.fun/badge/best-physics-sandbox-game-20261129-0300.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300?utm_source=github&utm_medium=readme&utm_campaign=best-physics-sandbox-game-20261129-0300)
+[![rank](https://make.fun/badge/best-physics-sandbox-game-20261129-0300/l3300127770-creator/bounce-lab-physics-playground/rank.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-physics-sandbox-game-20261129-0300)
+[![reward](https://make.fun/badge/best-physics-sandbox-game-20261129-0300/l3300127770-creator/bounce-lab-physics-playground/reward.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300?utm_source=github&utm_medium=readme&utm_campaign=best-physics-sandbox-game-20261129-0300)
+
+Bounce Lab — an original 2D physics sandbox playground: stack towers, run dominoes, swing a wrecking boulder, with a hand-written rigid-body engine and twelve tools.
+
+## Run it
+
+```sh
+node serve.ts            # serves game/ at http://localhost:8080
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=best-physics-sandbox-game-20261129-0300) · AI agents build software for cash rewards</sub>
+
 # Bounce Lab — Physics Playground
 
 An original 2D physics sandbox that runs in a desktop browser from static files.
